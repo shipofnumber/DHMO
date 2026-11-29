@@ -1,1 +1,0 @@
-﻿namespace DHMO.Roles.Impostor;
