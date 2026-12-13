@@ -1,0 +1,5 @@
+"document.tip.winCond.scarlet.solo.title" : "独立胜利"
+"document.tip.winCond.scarlet.solo" : "魅魔与真爱在仅剩3人存活时将独立胜利"
+
+"options.role.scarlet.canSoloWin" : "可以独立胜利"
+"options.role.scarlet.canSoloWin.detail" : "开启后，魅魔及其真爱在剩余3人时将独立胜利。"

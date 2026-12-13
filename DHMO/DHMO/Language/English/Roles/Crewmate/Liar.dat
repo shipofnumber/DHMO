@@ -1,0 +1,38 @@
+# Role
+
+"role.liar.name" : "Liar"
+"role.liar.short" : "Li"
+"role.liar.blurb" : "Drowning In Lies"
+
+# Document
+
+"role.liar.doc" : "The Liar can weave a lie to swap the roles of two players."
+"role.liar.ability.title" : "Innate Ability [Lie]"
+"role.liar.ability.main" : "Select 2 players. Once the meeting ends, they are shrouded in a lie and have their roles swapped.<br>After the next meeting ends, they swap back to their original roles.<br>If either player dies during this period, the lie will <b>shatter</b>."
+"role.liar.tips" : "・This role is created by <b>DHMO</b>."
+
+# Options
+
+"options.role.liar.detail" : "The Liar swaps the roles of two players through deception."
+"options.role.liar.lieCooldown" : "Lie Cooldown"
+"options.role.liar.lieUsesOf" : "Lie Use"
+"options.role.liar.lieUsesOf.default" : "Default"
+"options.role.liar.lieUsesOf.task" : "Tasks"
+"options.role.liar.numOfLie" : "Num of Lies"
+"options.role.liar.task" : "Task Settings"
+"options.role.liar.requiredTasksToLira" : "Tasks Required Per Lie"
+"options.role.liar.canLieImp" : "Can Lie On Imp"
+"options.role.liar.canLieNeu" : "Can Lie On Neu"
+"options.role.liar.shatterOf" : "Lie Shattering"
+"options.role.liar.shatterOf.original" : "Original Role"
+"options.role.liar.shatterOf.current" : "Current Role"
+"options.role.liar.shatterOf.special" : "Special"
+"options.role.liar.shatterOf.detail" : "<b>Special</b>: Impostor roles revert to a regular Impostor.   Crewmate roles revert to a regular Crewmate."
+
+# UI
+
+"button.label.liar.lie" : "lie"
+
+# Notification
+
+"role.liar.lieNotification" : "%PLAYER1% and %PLAYER2% have been selected!<br>They will be shrouded in lies after the meeting ends."

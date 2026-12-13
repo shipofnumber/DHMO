@@ -1,0 +1,5 @@
+"document.tip.winCond.scarlet.solo.title" : "Solo Trigger"
+"document.tip.winCond.scarlet.solo" : "The Scarlet and the favorite win when only 3 players alived."
+
+"options.role.scarlet.canSoloWin" : "Can Solo Win"
+"options.role.scarlet.canSoloWin.detail" : "When turned on, the Scarlet and the favorite will win solo when 3 players alived."

@@ -1,0 +1,29 @@
+# Assignable
+
+"role.evilAdjudicator.name" : "Evil Adjudicator"
+"role.evilAdjudicator.short" : "EA"
+"role.evilAdjudicator.blurb" : "Order in the Court!"
+
+# Document
+
+"role.evilAdjudicator.doc" : "An impostor who can adjourn the meeting to end it forcibly, and has a special sacrificial exile mechanic."
+"role.evilAdjudicator.ability.title" : "Inherent Ability [Legal Effect]"
+"role.evilAdjudicator.ability.main" : "Force an adjournment to end the meeting. <br>When the meeting resumes, if more than half of the surviving players skip voting, <b>Sacrificial Exile</b> will be triggered. <br><br><b>Sacrificial Exile</b>: A random player who is neither the Joker nor on your team will be exiled."
+"role.adjudicator.ability.adjourn" : "<title>Adjourn</title>Force end the meeting. The meeting will resume after a period of time.<br>The emergency meeting button will be disabled in this period.<br>And the resumed meeting retains the original discussion and voting time."
+"role.evilAdjudicator.tips" : "・If the reporter of the original meeting dies or the reported player is revived, the meeting will not resume.<br>・The role is created by <b>DHMO</b>."
+
+# Options
+
+"options.role.evilAdjudicator.detail" : "The Evil Adjudicator buys time for the allies by adjourning meetings."
+"options.role.evilAdjudicator.numOfadjourn" : "Num of Adjourns"
+"options.role.evilAdjudicator.resumeCountdown" : "Resume Countdown"
+"options.role.evilAdjudicator.sacrificialExileFilter" : "Sacrificial Exile Filter"
+
+# UI
+
+"role.evilAdjudicator.sacrificialExileTitle" : "Someone Will Sacrifice"
+"role.evilAdjudicator.sacrificialExileText" : "Someone has to take the blame......"
+"role.evilAdjudicator.resumeText" : "Time until the meeting reopens: %TIME%s"
+"role.evilAdjudicator.presentPushEmergencyMeetingText" : "YOU CANNOT CALL DURING THE ADJOURNMENT"
+"role.evilAdjudicator.adjournText" : "The Adjudicator has adjourned."
+"button.label.evilAdjudicator.adjourn" : "adjourn"

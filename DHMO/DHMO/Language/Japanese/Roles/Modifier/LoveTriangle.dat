@@ -1,0 +1,47 @@
+# Assignable
+
+"role.loveTriangle.name" : "トリラバー"
+"role.loveTriangle.generalBlurb" : "三角形には安定性があります"
+
+# Document
+
+"document.tip.winCond.loveTriangle.title" : "トリラバーズ単独勝利"
+"document.tip.winCond.loveTriangle" : "生存者数が5人のとき、3人とも生存していると勝利します。"
+
+"role.loveTriangle.doc" : "3人1組のモディファイアです。相方の1人が死亡すると3人とも死亡します。"
+"role.loveTriangle.winCond" : "全生存者が5人以下になった段階で、3人ともが生存していること。<br>トリラバーは<b>トリラバーズ単独勝利</b>でのみ勝利でき、元の役職で勝利できません。"
+"role.loveTriangle.tips" : "・この役職は、<b>DHMO</b>アドオンで追加されました。"
+
+# Options
+
+"options.role.loveTriangle.detail" : "3人1組のモディファイアで、1人が死亡すると残り2人も死亡します。"
+"options.lover.triangleMode" : "トリラバーズモード"
+"options.loveTriangle.involveCooldown" : "関与クールダウン"
+"options.loveTriangle.involveInactiveTurns" : "関与封印までのターン数"
+"options.loveTriangle.involveInactiveTurns.detail" : "トリラバーズができたターンから、設定ターンが経過すると関与が使用不可能になります。"
+"options.loveTriangle.sealUntilSecondTurn" : "次ターンまで関与使用不可" 
+"options.loveTriangle.sealUntilSecondTurn.detail" : "トリラバーズができたターンから、次ターンまで関与を使用不可能にします。"
+"options.loveTriangle.meetingChat" : "トライアングル会議チャット"
+
+# Game
+
+"chat.loveTriangleText" : "トリラバー"
+
+# UI
+
+"button.label.lover.involve" : "関与"
+
+# Stats
+
+# Team
+
+"end.detail.loveTriangle.win" : "トリラバーズ単独勝利"
+"end.detail.loveTriangle.blocked" : "トリラバーズ以外の全ての勝利をブロックしました。"
+
+"end.loveTriangle" : "トリラバーズ勝利%EXTRA%"
+
+# Document
+
+"document.tip.winCond.teams.loveTriangle" : "トリラバーズ"
+"document.tip.winCond.loveTriangles.title" : "トリラバーズ単独勝利"
+"document.tip.winCond.loveTriangles.normal" : "生存者数が5人のとき、3人とも生存していると勝利します。"

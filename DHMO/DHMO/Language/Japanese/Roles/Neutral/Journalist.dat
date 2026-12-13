@@ -1,0 +1,49 @@
+# Assignable
+
+"role.journalist.name" : "ジャーナリスト"
+"role.journalist.short" : "ジャー"
+"role.journalist.blurb" : "成功への礎"
+"role.journalist.taskText" : "写真を撮り、バズる<br>(%DETAIL%)"
+"role.journalist.taskTextBuzz" : "バズポイント: %CB%/%GB%"
+"role.journalist.taskTextPhoto" : "撮影枚数: %CP%/%GP%"
+
+# Document
+
+"document.tip.winCond.journalist.title" : "特殊勝利"
+"document.tip.winCond.journalist" : "指定数のプレイヤーの写真とバズポイントを獲得すると勝利します。"
+
+"role.journalist.doc" : "プレイヤーを撮影し、会議にてバズポイントを稼ぐ第三陣営です。<br>他のプレイヤーは撮影対象を予想してバズポイントの獲得を防ぎましょう。"
+"role.journalist.winCond" : "十分なバズポイントと写真を獲得する。"
+"role.journalist.ability.title" : "固有能力 "ホットニュース""
+"role.journalist.ability.main" : "追跡中のプレイヤーのカメラから写真を撮影して会議で公開します。写真内で追跡中のプレイヤーは隠されます。<br>全プレイヤーは写真をクリックして、写っている隠されたプレイヤーが誰かを予想できます。<br>予想が外れるとバズポイントが1点加算され、予想しない場合は0.5点加算されます。"
+"role.journalist.tips" : "・この役職は、<b>DHMO</b>アドオンで追加されました。"
+
+# Options
+
+"options.role.journalist.detail" : "プレイヤーを撮影し、会議にてバズポイントを稼ぐ第三陣営です。"
+"options.role.journalist.trackCoolDown" : "追跡クールダウン"
+"options.role.journalist.requiredBuzz" : "勝利に必要なバズポイント"
+"options.role.journalist.requiredPhotos" : "勝利に必要な写真枚数"
+"options.role.journalist.telephotoFinderSize" : "望遠ファインダーサイズ"
+"options.role.journalist.wideAngleFinderSize" : "広角ファインダーサイズ"
+
+# UI
+
+"ui.action.journalist.camera" : "写真を撮影します。"
+"ui.action.journalist.toggle" : "ファインダーの向きを90度回転させます。"
+"ui.journalist.photoInfo" : "ジャーナリストの写真を<b>クリック</b>して真っ黒な撮影対象を予想します。<br>予想が外れたり、予想しないとジャーナリストがバズポイントを獲得してしまいます。"
+"button.label.journalist.track" : "追跡"
+"button.label.journalist.monitor" : "観察"
+"button.label.journalist.shot" : "撮影"
+
+# Notification
+
+"role.journalist.completeSpeculateNotification" : "予想完了！ご協力、ありがとうございます :)"
+"role.journalist.discloseNotification" : "ジャーナリストが写真を公開した。<br>さあ、撮影対象を予想しよう！"
+
+# Game
+
+"end.detail.journalist.win" : "ジャーナリストの特殊勝利"
+
+"teams.journalist" : "ジャーナリスト"
+"end.journalist" : "ジャーナリスト%EXTRA%勝利"

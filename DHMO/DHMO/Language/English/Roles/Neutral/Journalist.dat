@@ -1,0 +1,52 @@
+# Assignable
+
+"role.journalist.name" : "Journalist"
+"role.journalist.short" : "Jo"
+"role.journalist.blurb" : "Dreaming Of Success"
+"role.journalist.taskText" : "The goal of becoming a well-known journalist.<br>（%DETAIL%）"
+"role.journalist.taskTextBuzz" : "Buzz：%CB%/%GB%"
+"role.journalist.taskTextPhoto" : "Num of photos：%CP%/%GP%"
+
+# Document
+
+"document.tip.winCond.journalist.title" : "Public Opinion Win"
+"document.tip.winCond.journalist" : "When enough news buzz is reached, public opinion will be steered to hype yourself up as a win."
+
+"role.journalist.doc" : "A neutral who takes photos of the selected player and discloses them at the meeting.<br>Speculate the hidden player in the picture to find out who they are!"
+"role.journalist.winCond" : "Achieved upon reaching <var>%BUZZ%</var> buzz points and <var>%PHOTO%</var> photos."
+"role.journalist.ability.title" : "Inherent Ability [Hot News]"
+"role.journalist.ability.main" : "Take photos from the cam of the tracked player to disclose at the meeting, and the tracked player will be hidden in the photo.<br>All players can click on the photo to speculate who the hidden player in the picture is.<br>An incorrect speculation adds 1 point of buzz, while making no speculation adds 0.5 points of buzz."
+"role.journalist.ability.track" : "<title>Track</title>Track a player."
+"role.journalist.ability.monitor" : "<title>Monitor</title>Keep the camera following the tracked player while allowing movement during this period."
+"role.journalist.ability.camera" : "<title>Shot</title>Take a photo while following the camera. <br> The photo must include the tracked player, and this player will be hidden."
+"role.journalist.tips" : "・The role is created by <b>DHMO</b>."
+
+# Options
+
+"options.role.journalist.detail" : "The Journalist may take photos of the selected player and disclose them at the meeting."
+"options.role.journalist.trackCoolDown" : "Track Cooldown"
+"options.role.journalist.requiredBuzz" : "Required Buzz"
+"options.role.journalist.requiredPhotos" : "Required Photos"
+"options.role.journalist.telephotoFinderSize" : "Telephoto Finder Size"
+"options.role.journalist.wideAngleFinderSize" : "Wide-angle Finder Size"
+
+# UI
+
+"ui.action.journalist.camera" : "Take a photo of the finder."
+"ui.action.journalist.toggle" : "Change the direction of the viewfinder."
+"ui.journalist.photoInfo" : "Click to speculate the hidden player in the picture.<br><b>Incorrect Speculation</b> or <b>No Speculation</b> will both accumulate buzz for the Journalist."
+"button.label.journalist.track" : "track"
+"button.label.journalist.monitor" : "monitor"
+"button.label.journalist.shot" : "shot"
+
+# Notification
+
+"role.journalist.completeSpeculateNotification" : "You have finished speculating! Thank you for your contribution to journalism :)"
+"role.journalist.discloseNotification" : "The Journalist disclosed the photo.<br>Come and guess who the main character in the picture is!"
+
+# Game
+
+"end.detail.journalist.win" : "Journalist public opinion wins"
+
+"teams.journalist" : "Journalist"
+"end.journalist" : "Journalist Wins%EXTRA%"

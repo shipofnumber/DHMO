@@ -1,0 +1,5 @@
+# Sabotage
+
+"options.map.group.sabotage" : "サボタージュ設定"
+"options.map.commsEffectEnhancement" : "通信サボ中の能力妨害"
+"options.map.commsEffectEnhancement.detail" : "オンにすると、通信サボタージュ中にクルーメイトは能力を使用できなくなります。"

@@ -1,0 +1,29 @@
+# Assignable
+
+"role.evilAdjudicator.name" : "イビルジャッジ"
+"role.evilAdjudicator.short" : "ジャッ"
+"role.evilAdjudicator.blurb" : "法廷では静粛に!"
+
+# Document
+
+"role.evilAdjudicator.doc" : "会議を休廷し、一時的に終了させられるインポスターです。また特殊な犠牲追放も行われます。"
+"role.evilAdjudicator.ability.title" : "固有能力 "法の効力""
+"role.evilAdjudicator.ability.main" : "会議を強制的に休廷すると会議をスキップして決められた時間後に再招集します。<br>再開された会議では休廷前の会議時間を引き継ぎ、犠牲追放が発生する場合があります。<br>犠牲追放はスキップに半数以上の票が入った場合に発生し、スキップ投票者から1人が追放されます。"
+"role.adjudicator.ability.adjourn" : "<title>休廷</title>会議を強制終了します。その後、しばらくすると再開されます。<br>休廷中は緊急会議ボタンは使用できなくなります。<br>また、再開された会議では元の議論時間や投票時間が引き継がれます。"
+"role.evilAdjudicator.tips" : "・元の会議の通報者が死んだり、報告されたプレイヤーが復活した場合、会議は再開されません。<br>・この役職は、<b>DHMO</b>アドオンで追加されました。"
+
+# Options
+
+"options.role.evilAdjudicator.detail" : "イビルジャッジは味方の為に会議を延期できるインポスターです。"
+"options.role.evilAdjudicator.numOfadjourn" : "休廷可能回数"
+"options.role.evilAdjudicator.resumeCountdown" : "再招集クールダウン"
+"options.role.evilAdjudicator.sacrificialExileFilter" : "犠牲追放フィルター"
+
+# UI
+
+"role.evilAdjudicator.sacrificialExileTitle" : "誰かが犠牲になる"
+"role.evilAdjudicator.sacrificialExileText" : "誰かが責任を負うべきだ......"
+"role.evilAdjudicator.resumeCountdownText" : "再招集までの時間: %TIME%s"
+"role.evilAdjudicator.presentPushEmergencyMeetingText" : "休廷中は新しく緊急会議を始められない。"
+"role.evilAdjudicator.adjournText" : "イビルジャッジが休廷を言い渡した"
+"button.label.evilAdjudicator.adjourn" : "休廷"

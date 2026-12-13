@@ -1,0 +1,18 @@
+# LobbyRules
+
+"ui.lobbyRules" : "房间规则"
+"ui.lobbyRule.currentRule" : "当前房规：%RULE%"
+"ui.lobbyRules.none" : "无"
+"ui.lobbyRules.host" : "房主"
+"ui.lobbyRules.confirmation" : "确认"
+"ui.lobbyRules.set" : "设为"
+"ui.lobbyRules.paste" : "粘贴"
+"ui.lobbyRules.delete" : "删除"
+"ui.lobbyRules.back" : "返回"
+"ui.lobbyRules.create" : "创建房规"
+"ui.lobbyRules.create.title" : "标题"
+"ui.lobbyRules.input" : "请填写房规。"
+"ui.lobbyRules.fieldEmpty" : "输入框不能为空。"
+"ui.lobbyRules.noAnyRule" : "当前没有房规。"
+"ui.lobbyRules.setRule" : "<b>%RULE%</b>被设为当前房规。"
+"ui.lobbyRules.noTextError" : "房规无内容。"
