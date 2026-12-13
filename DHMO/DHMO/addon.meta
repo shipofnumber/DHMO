@@ -1,0 +1,9 @@
+{
+	"Id" : "DHMO",
+	"Name" : "DHMO",
+	"Author" : "Water",
+	"Description" : "A addon added some interesting roles and features.<br>Thanks to the contributors below!<br>Icon Sponsor: Exeupres<br>Japanese Translator: TandK",
+	"Version" : "1.14.1",
+	"Build" : "1125",
+	"Dependency": [],
+}

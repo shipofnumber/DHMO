@@ -1,0 +1,51 @@
+# Assignable
+
+"role.jailor.name" : "ウォーデン"
+"role.jailor.short" : "ウ"
+"role.jailor.blurb" : "疑わしきは罰せよ"
+
+# Document
+
+"role.jailor.doc" : "プレイヤーを投獄して情報を聞き出したり、処刑したりできるクルーメイトです。"
+"role.jailor.ability.title" : "固有能力 "尋問""
+"role.jailor.ability.main" : ""
+"role.jailor.ability.jail" : "<title>投獄</title>ターゲットを投獄しようとします。会議中に投獄を実行します。<br>%JAILINAROW%"
+"role.jailor.ability.execute" : "<title>処刑</title>投獄したプレイヤーをキルします。<br>処刑した相手がクルーメイトだった場合は投票権を失い、投獄もできなくなります。"
+"role.jailor.ability.inJail" : "<title>投獄されたプレイヤー</title>投獄されたプレイヤーには会議画面にて左のマークが付きます。<br>投獄されたプレイヤーは投票や能力発動ができず、他人からも投票や能力を行使されません。"
+"role.jailor.ability.jailinArow" : "<var>会議終了後、投獄したプレイヤーは他のプレイヤーを投獄するまで開放されません。</var>"
+"role.jailor.ability.clearJailed" : "<var>会議終了後、投獄したプレイヤーは開放されます。</var>"
+"role.jailor.tips" : "・この役職は、Among Us MOD <b>Town of Us Mira</b> から移植され、<b>DHMO</b>アドオンで追加されました。"
+
+# Options
+
+"options.role.jailor.detail" : "プレイヤーを投獄し処刑できるクルーメイトです。"
+"options.role.jailor.jailCooldown" : "投獄クールダウン"
+"options.role.jailor.jailDuration" : "投獄所要時間"
+"options.role.jailor.jailinArow" : "連続して投獄可能"
+"options.role.jailor.limitAbilityUsesOf" : "能力の回数制限"
+"options.role.jailor.limitAbilityUsesOf.jail" : "投獄"
+"options.role.jailor.limitAbilityUsesOf.execute" : "処刑"
+"options.role.jailor.numOfjail" : "投獄可能回数"
+"options.role.jailor.numOfexecute" : "処刑可能回数"
+"options.role.jailor.maxLeftVotingTimeForExecuting" : "処刑可能な残り会議時間"
+"options.role.jailor.canExecuteLovers" : "ラバーズを処刑可能"
+"options.role.jailor.hasJailorchat" : "牢獄チャット"
+
+# Game
+
+"chat.jailor" : "[牢獄]"
+"chat.jailorText" : "牢獄"
+
+# UI
+
+"button.label.jailor.jail" : "投獄"
+"button.label.jailor.execute" : "処刑"
+
+# Notification
+
+"role.jailor.jailedNotification" : "ウォーデンに投獄された！無実を証明しよう。"
+"role.jailor.executeMissedNotification" : "誤った対象を処刑しました…<br>信頼を失い、以降の投票は無効となります。"
+
+# Status
+
+"state.execution" : "処刑"

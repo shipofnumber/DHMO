@@ -1,0 +1,29 @@
+# Assignable
+
+"role.evilAdjudicator.name" : "邪恶的庭审官"
+"role.evilAdjudicator.short" : "邪庭"
+"role.evilAdjudicator.blurb" : "肃静！"
+
+# Document
+
+"role.evilAdjudicator.doc" : "邪恶的庭审官可以进行休庭强制结束会议，同时具有特殊的牺牲放逐机制。"
+"role.evilAdjudicator.ability.title" : "固有能力【法律效力】"
+"role.evilAdjudicator.ability.main" : "进行休庭强制结束会议。<br>在重启会议上，如果存活玩家弃票的人数大于一半，则会触发<b>牺牲放逐</b>。<br><br><b>牺牲放逐</b>：随机选择一名非小丑非队友的玩家进行放逐。"
+"role.adjudicator.ability.adjourn" : "<title>休庭</title>强制结束会议。休庭后会议将在一段时间后重启。<br>在此期间无法使用紧急会议按钮，重启会议继承原会议的讨论时间和投票时间。"
+"role.evilAdjudicator.tips" : "・当原会议的报告人死亡或被报告者复活，会议不会重启。<br>・本职业由<b>DHMO</b>添加。"
+
+# Options
+
+"options.role.evilAdjudicator.detail" : "邪恶的庭审官通过休庭为队友争得轮次。"
+"options.role.evilAdjudicator.numOfadjourn" : "休庭次数"
+"options.role.evilAdjudicator.resumeCountdown" : "重启倒计时"
+"options.role.evilAdjudicator.sacrificialExileFilter" : "牺牲放逐过滤"
+
+# UI
+
+"role.evilAdjudicator.sacrificialExileTitle" : "需要有人为此牺牲..."
+"role.evilAdjudicator.sacrificialExileText" : "%PLAYER%成为了这次会议的替罪羊。"
+"role.evilAdjudicator.resumeText" : "距离重启会议还剩：%TIME%s"
+"role.evilAdjudicator.presentPushEmergencyMeetingText" : "处于休庭间隙，无法召开新的紧急会议"
+"role.evilAdjudicator.adjournText" : "庭审官宣布休庭。"
+"button.label.evilAdjudicator.adjourn" : "休庭"

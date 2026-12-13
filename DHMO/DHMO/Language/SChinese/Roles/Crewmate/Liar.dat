@@ -1,0 +1,38 @@
+# Assignable
+
+"role.liar.name" : "谎言者"
+"role.liar.short" : "谎"
+"role.liar.blurb" : "于谎言中沉沦"
+
+# Document
+
+"role.liar.doc" : "谎言者可以制作谎言交换两名玩家的职业。"
+"role.liar.ability.title" : "固有能力【谎言】"
+"role.liar.ability.main" : "选定2名玩家，在会议结束后他们会被谎言笼罩交换职业，而在下一次会议结束后，他们则会重新交换回自己职业。<br>在此期间如果两方有一方死亡，则会导致<b>谎言破碎</b>。"
+"role.liar.tips" : "・本职业由<b>DHMO</b>添加。"
+
+# Options
+
+"options.role.liar.detail" : "谎言者通过谎言将两名玩家的职业进行交换。"
+"options.role.liar.lieCooldown" : "谎言冷却时间"
+"options.role.liar.lieUsesOf" : "谎言次数限制"
+"options.role.liar.lieUsesOf.default" : "默认"
+"options.role.liar.lieUsesOf.task" : "任务"
+"options.role.liar.numOfLie" : "谎言次数"
+"options.role.liar.task" : "任务设定"
+"options.role.liar.requiredTasksToLira" : "每次谎言所需任务数"
+"options.role.liar.canLieImp" : "可以对伪装者制造谎言"
+"options.role.liar.canLieNeu" : "可以对第三方制造谎言"
+"options.role.liar.shatterOf" : "谎言破碎"
+"options.role.liar.shatterOf.original" : "恢复原职业"
+"options.role.liar.shatterOf.current" : "保持现状"
+"options.role.liar.shatterOf.special" : "特殊"
+"options.role.liar.shatterOf.detail" : "<b>特殊</b>：伪装者职业会变为普通伪装者。<br>   船员职业会变为普通船员。"
+
+# UI
+
+"button.label.liar.lie" : "谎言"
+
+# Notification
+
+"role.liar.lieNotification" : "%PLAYER1%和%PLAYER2%已被选定！<br>他们在会议结束后将被谎言笼罩。"

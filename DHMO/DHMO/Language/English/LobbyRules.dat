@@ -1,0 +1,18 @@
+# LobbyRules
+
+"ui.lobbyRules" : "Lobby Rules"
+"ui.lobbyRule.currentRule" : "Current Rule: %RULE%"
+"ui.lobbyRules.none" : "None"
+"ui.lobbyRules.host" : "Host"
+"ui.lobbyRules.confirmation" : "Confirm"
+"ui.lobbyRules.set" : "Set"
+"ui.lobbyRules.paste" : "Paste"
+"ui.lobbyRules.delete" : "Delete"
+"ui.lobbyRules.back" : "Back"
+"ui.lobbyRules.create" : "Create Rule"
+"ui.lobbyRules.create.title" : "Title"
+"ui.lobbyRules.input" : "Please fill in the rule."
+"ui.lobbyRules.fieldEmpty" : "Input field cannot be empty."
+"ui.lobbyRules.noAnyRule" : "There are no lobby rules currently."
+"ui.lobbyRules.setRule" : "<b>%RULE%</b> has been set as the current lobby rule."
+"ui.lobbyRules.noTextError" : "The rule has no content."

@@ -1,0 +1,45 @@
+# Assignable
+
+"role.bomber.name" : "ボンバー"
+"role.bomber.short" : "ボン"
+"role.bomber.blurb" : "エクスプロージョン！"
+
+# Document
+
+"role.bomber.doc" : "時限爆弾を他のプレイヤーに爆弾回しすることで、時間経過後に対象をキルするインポスターです。"
+"role.bomber.ability.title" : "固有能力 "恐怖の爆弾ラリー""
+"role.bomber.ability.main" : "時限爆弾を起動すると他のプレイヤーに回せます。<br>時限爆弾には<b>起動フェーズ</b>と<b>爆発フェーズ</b>の2種類があります。<br><br><b>起動フェーズ</b>：時限爆弾を所持していることはボンバーのみ分かります。<br><b>爆発フェーズ</b>：時限爆弾を所持していることを本人が自覚できます。時間が経過すると、爆発します。"
+"role.bomber.ability.ignite" : "<title>起動</title>時限爆弾を<var>%OF%</var>に仕掛けます。"
+"role.bomber.ability.pass" : "<title>爆弾回し</title>起動済みの時限爆弾を持っている時に、対象のプレイヤーに爆弾を回します。<br>爆発までの時間は引き継ぎ、ボンバー以外のプレイヤーは爆弾回しに<b>3秒</b>のクールダウンがあります。"
+"role.bomber.ability.evidence" : "<title>爆発の痕跡</title>時限爆弾が爆発した地点に痕跡が残ります。<br>設定によっては死体が残りません。"
+"role.bomber.ability.self" : "<var>自身</var>"
+"role.bomber.ability.other" : "<var>他のプレイヤー</var>"
+"role.bomber.tips" : "・時限爆弾は<b><color=red>インポスター</color></b>もキルします。<br>・爆散はベイト通報を発生させません。<br>・この役職は、<b>DHMO</b>アドオンで追加されました。"
+
+# Options
+
+"options.role.bomber.detail" : "時限爆弾による遠隔キルができるインポスターです。"
+"options.role.bomber.igniteBombOn" : "時限爆弾の対象"
+"options.role.bomber.igniteBombOn.detail" : "時限爆弾の対象を他のプレイヤーに設定した場合、他のプレイヤーに直接爆弾を渡します。"
+"options.role.bomber.igniteBombOn.self" : "自身"
+"options.role.bomber.igniteBombOn.other" : "他のプレイヤー"
+"options.role.bomber.canVanillaKill" : "通常キル可能"
+"options.role.bomber.syncKillAndIgniteCooldown" : "通常キルと起爆のクールダウンを共有"
+"options.role.bomber.igniteBombCooldown" : "時限爆弾クールダウン"
+"options.role.bomber.activateBombDuration" : "起動フェーズ時間"
+"options.role.bomber.bombExplosionDuration" : "爆発フェーズ時間"
+"options.role.bomber.afterMeetingResetBomb" : "会議後に爆発までの時間をリセット"
+"options.role.bomber.bombKillLeftDeadbody" : "時限爆弾のキルで死体が残る"
+
+# Game
+
+"gameAction.bomber.passBomb" : "爆弾回し"
+
+# UI
+
+"button.label.bomber.igniteBomb" : "起動"
+"button.label.game.passBomb" : "渡す"
+
+# Status
+
+"state.bomb.explosion" : "爆散"

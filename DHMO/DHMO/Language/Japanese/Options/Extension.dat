@@ -1,0 +1,5 @@
+"document.tip.winCond.scarlet.solo.title" : "スカーレット単独勝利"
+"document.tip.winCond.scarlet.solo" : "生存者数が3人のとき、互いに生存していると本命と共に勝利します。"
+
+"options.role.scarlet.canSoloWin" : "単独勝利可能"
+"options.role.scarlet.canSoloWin.detail" : "この設定をオンにすると、生存者が3人になった時点でスカーレットと本命で単独勝利します。"

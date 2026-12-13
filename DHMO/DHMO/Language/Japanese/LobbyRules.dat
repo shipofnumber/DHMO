@@ -1,0 +1,18 @@
+# LobbyRules
+
+"ui.lobbyRules" : "ロビールール"
+"ui.lobbyRule.currentRule" : "現在のルール：%RULE%"
+"ui.lobbyRules.none" : "なし"
+"ui.lobbyRules.host" : "ホスト"
+"ui.lobbyRules.confirmation" : "確認"
+"ui.lobbyRules.set" : "設定"
+"ui.lobbyRules.paste" : "貼り付け"
+"ui.lobbyRules.delete" : "削除"
+"ui.lobbyRules.back" : "戻る"
+"ui.lobbyRules.create" : "ルール作成"
+"ui.lobbyRules.create.title" : "タイトル"
+"ui.lobbyRules.input" : "ルールを入力してください。"
+"ui.lobbyRules.fieldEmpty" : "入力欄は空にできません。"
+"ui.lobbyRules.noAnyRule" : "現在ロビールールはありません。"
+"ui.lobbyRules.setRule" : "<b>%RULE%</b> が現在のロビールールとして設定されました。"
+"ui.lobbyRules.noTextError" : "ルールの内容が空です。"

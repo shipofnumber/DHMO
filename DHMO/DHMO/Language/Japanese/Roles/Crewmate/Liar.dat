@@ -1,0 +1,38 @@
+# Assignable
+
+"role.liar.name" : "ライアー"
+"role.liar.short" : "ラ"
+"role.liar.blurb" : "嘘に溺れて"
+
+# Document
+
+"role.liar.doc" : "ライアーは虚言を使って、2人のプレイヤーの職業を入れ替えることができるマッドメイトです。"
+"role.liar.ability.title" : "固有能力 "虚言""
+"role.liar.ability.main" : "2人のプレイヤーを選択し、会議後から1ターンの間互いの職業を入れ替えます。<br>その間にどちらかのプレイヤーが死亡した場合、<b>虚言の崩壊</b>が起こります。"
+"role.liar.tips" : "・この役職は、<b>DHMO</b>アドオンで追加されました。"
+
+# Options
+
+"options.role.liar.detail" : "ライアーは2人のプレイヤーの職業を入れ替えられるマッドメイトです。"
+"options.role.liar.lieCooldown" : "虚言クールダウン"
+"options.role.liar.lieUsesOf" : "虚言使用制限"
+"options.role.liar.lieUsesOf.default" : "デフォルト"
+"options.role.liar.lieUsesOf.task" : "タスク"
+"options.role.liar.numOfLie" : "虚言使用可能回数"
+"options.role.liar.task" : "タスク設定"
+"options.role.liar.requiredTasksToLira" : "能力ごとのタスク数"
+"options.role.liar.canLieImp" : "インポスターに使用可能"
+"options.role.liar.canLieNeu" : "第三陣営に使用可能"
+"options.role.liar.shatterOf" : "虚言の崩壊"
+"options.role.liar.shatterOf.original" : "元の役職に戻る"
+"options.role.liar.shatterOf.current" : "変化なし"
+"options.role.liar.shatterOf.special" : "特殊"
+"options.role.liar.shatterOf.detail" : "<b>特殊</b>：インポスター役職は通常のインポスターになり、クルーメイト役職は通常のクルーメイトになります。"
+
+# UI
+
+"button.label.liar.lie" : "虚言"
+
+# Notification
+
+"role.liar.lieNotification" : "%PLAYER1%と%PLAYER2%を選択した！会議後に、役職が入れ替わります。"

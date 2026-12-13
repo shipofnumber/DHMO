@@ -1,0 +1,20 @@
+# ClientOption
+
+"config.client.introRoleTextBold" : "开场界面职业文本粗体"
+
+# Certification
+
+"certification.notification" : "%PLAYER%%REASON%！"
+
+# TimeMoment
+
+"role.timeHunt.meetingButtonText" : "危险悄然逼近..."
+
+# Help
+
+"help.command.showRule" : "显示房规"
+
+# Action
+
+"input.pass" : "传递行动"
+"input.pass.detail" : "该行动用于炸弹王的炸弹传递。"

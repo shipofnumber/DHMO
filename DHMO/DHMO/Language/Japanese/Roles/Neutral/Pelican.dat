@@ -1,0 +1,53 @@
+# Assignable
+
+"role.pelican.name" : "ペリカン"
+"role.pelican.short" : "ペリ"
+"role.pelican.blurb" : "食べ放題!"
+
+# Document
+
+"document.tip.winCond.pelican.devour.title" : "丸呑み勝利"
+"document.tip.winCond.pelican.devour" : "全プレイヤーを丸呑みするか、全生存者が自陣営になると勝利します。"
+"document.tip.winCond.pelican.huntOver.title" : "ハント生存勝利"
+"document.tip.winCond.pelican.huntOver" : "ペリカンハントを生き残ると勝利します。"
+
+"role.pelican.doc" : "プレイヤーを丸呑みし、会議開始時に消化してキルする第三キル陣営です。"
+"role.pelican.winCond" : "自分以外の全員を殲滅する。丸呑みしたプレイヤーは生存者に含まない。<var>%WIN%</var>"
+"role.pelican.winCond.pelicanHuntOver" : "<br>もしくは、ペリカンハントを生き残る。"
+"role.pelican.ability.title" : "固有能力 "底なしの食欲""
+"role.pelican.ability.main" : "プレイヤーをまるごと丸呑みできます。丸呑みされたプレイヤーは死亡せず、会議開始時に消化され死体なしでキルします。 %PELICANHUNT%"
+"role.pelican.ability.devour" : "<title>丸呑み</title>プレイヤーを生存状態で行動不能にし、会議開始時に死体を出さずにキルします。<br>丸呑みされたプレイヤーはペリカン視点に固定されます。"
+"role.pelican.ability.pelicanHunt" : "<br>生存人数が自分を含めて<var>%NUM%</var>人まで減ると、<b>ペリカンハント</b>に突入します。<br>ペリカンハント中は全員が緊急ボタン、ベント、通報、サボタージュを使用不可になります。<br>突入から<var>%DURATION%</var>秒経過し、生存していればペリカンが勝利します。"
+"role.pelican.tips" : "・丸呑みしたペリカンがキルされると、丸呑みされたプレイヤーは全員開放されます。<br>・この役職は、<b>DHMO</b>アドオンで追加されました。"
+
+# Options
+
+"options.role.pelican.detail" : "プレイヤーを丸呑みできる第三キル陣営です。"
+"options.role.pelican.devourCooldown" : "丸呑みクールダウン"
+"options.role.pelican.additionalCooldown" : "丸呑み後の追加キルクールダウン時間"
+"options.role.pelican.canCallEmergencyMeeting" : "緊急会議ボタンを使用可能"
+"options.role.pelican.group.pelicanHunt" : "ペリカンハント設定"
+"options.role.pelican.pelicanHunt" : "ペリカンハント"
+"options.role.pelican.pelicanHuntAlive" : "ペリカンハントに必要な残り生存者数"
+"options.role.pelican.pelicanHuntDuration" : "ペリカンハント持続時間"
+"options.role.pelican.taskPhaseRestartEnterPelicanHuntDisperse" : "会議後に全員を分散する"
+
+# UI
+
+"button.label.pelican.devour" : "丸呑み"
+"timeHunt.pelican" : "ペリカンの勝利の宴まであと %TIME%"
+
+# Notification
+
+"role.pelican.devouredNotification" : "ペリカンに呑み込まれてしまった！"
+
+# Game
+
+"end.detail.pelican.huntOverWin" : "ペリカンハント生存勝利"
+
+"teams.pelican" : "ペリカン"
+"end.pelican" : "ペリカン%EXTRA%勝利"
+
+# Status
+
+"state.digestion" : "消化"

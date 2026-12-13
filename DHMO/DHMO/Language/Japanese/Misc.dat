@@ -1,0 +1,20 @@
+# ClientOption
+
+"config.client.introRoleTextBold" : "イントロの太字役職テキスト"
+
+# Certification
+
+"certification.notification" : "%PLAYER%%REASON%！"
+
+# TimeMoment
+
+"role.timeHunt.meetingButtonText" : "危険がひそかに近づいている..."
+
+# Help
+
+"help.command.showRule" : "ロビールールを表示"
+
+# Action
+
+"input.pass" : "爆弾回しアクション"
+"input.pass.detail" : "このアクションは、ボンバーの爆弾回しに使用されます。<br>この設定は<b>DHMO</b>アドオンによって追加されました。"
